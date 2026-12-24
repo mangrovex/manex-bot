@@ -1,0 +1,5 @@
+schema: spec-driven
+context: |
+  MANEX-BOT, proyecto de investigación robótica empresarial de Manexware.
+  Portal público en español con Astro y Starlight.
+  Los conceptos no equivalen a pruebas y no se publican secretos.

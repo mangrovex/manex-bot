@@ -1,0 +1,46 @@
+---
+title: MANEX-BOT
+description: "Bitácora de ingeniería de un asistente robótico empresarial de Manexware."
+template: splash
+hero:
+  title: La inteligencia artificial cobra vida.
+  tagline: Un compañero robótico para escuchar, comprender y conversar. Diseñado para evolucionar desde una mascota de Manexware hasta un asistente empresarial conectado a Odoo.
+  image:
+    file: ../../assets/robot.png
+    alt: Concepto original de MANEX-BOT, robot azul y blanco de Manexware
+  actions:
+    - text: Explorar la ingeniería
+      link: /manex-bot/arquitectura/
+      icon: right-arrow
+      variant: primary
+    - text: Ver bitácora
+      link: /manex-bot/bitacora/
+      variant: minimal
+---
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+<div class="project-state">
+  <span class="status-dot"></span> **Investigación y desarrollo · 24 diciembre 2026**
+
+  La identidad visual y el prototipo geométrico V0.1 son los primeros entregables. La electrónica, la carcasa funcional y la conversación por voz están todavía en diseño.
+</div>
+
+## Ingeniería en evolución
+
+<CardGrid>
+  <LinkCard title="Diseño mecánico" href="/manex-bot/mecanica/" description="Carcasa modular, despiece, ventilación y montaje para un robot de escritorio." />
+  <LinkCard title="Electrónica" href="/manex-bot/electronica/" description="Raspberry Pi, ESP32, audio, ojos digitales y actuadores." />
+  <LinkCard title="Inteligencia artificial" href="/manex-bot/ia/" description="Activación por voz, modelos híbridos y diálogo natural." />
+  <LinkCard title="Integración Odoo" href="/manex-bot/odoo/" description="Consultas empresariales con permisos, auditoría y control humano." />
+</CardGrid>
+
+## De la idea al prototipo
+
+<a href="/manex-bot/galeria/"><img src="/manex-bot/images/plano.png" alt="Lámina conceptual de ingeniería de MANEX-BOT V1.0" loading="lazy" /></a>
+
+*Ilustración conceptual: no constituye un plano dimensional de fabricación.*
+
+<CardGrid>
+  <LinkCard title="Roadmap" href="/manex-bot/roadmap/" description="Hitos y criterios de aceptación, sin porcentajes de avance ficticios." />
+  <LinkCard title="Descargas" href="/manex-bot/descargas/" description="Prototipo geométrico V0.1 y referencias originales." />
+</CardGrid>
