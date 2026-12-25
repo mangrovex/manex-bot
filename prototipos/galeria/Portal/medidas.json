@@ -1,0 +1,15 @@
+{
+  "variante": "Portal",
+  "dimensiones_mm": [
+    95.121,
+    61.223,
+    158.4
+  ],
+  "triangulos": 192202,
+  "secciones_horizontales": 990,
+  "paso_mm": 0.16,
+  "apoyos": 2,
+  "margen_centro_masa_uniforme_mm": 14.91,
+  "iou_frontal_porcentaje": 91.02,
+  "3mf_verificado": true
+}
