@@ -7,3 +7,4 @@ Añadir una figura fija de 158,4 mm inspirada en la galería.
 - `figura` — malla de ensayo en dos formatos.
 ## Impact
 Conservar la descarga histórica y las rutas públicas.
+La revisión incluye renders de control del perfil y los ojos.
