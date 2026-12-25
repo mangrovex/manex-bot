@@ -13,10 +13,10 @@ Contenido: STL monobloque de 250 mm, GLB coloreado, script reproducible, README 
 ## Referencias
 
 - [Logotipo oficial de Manexware](/manex-bot/images/logo.webp)
-- [Personaje original](/manex-bot/images/robot.png)
-- [Ficha de diseño](/manex-bot/images/ficha.png)
-- [Lámina de ingeniería](/manex-bot/images/ingenieria.png)
-- [Arquitectura robótica](/manex-bot/images/arquitectura.png)
-- [Concepto técnico integral](/manex-bot/images/plano.png)
+- [Personaje · manex-bot 9369](/manex-bot/images/robot.svg)
+- [Ficha de diseño](/manex-bot/images/ficha.svg)
+- [Lámina de ingeniería](/manex-bot/images/ingenieria.svg)
+- [Arquitectura robótica](/manex-bot/images/arquitectura.svg)
+- [Concepto técnico integral](/manex-bot/images/plano.svg)
 
 No se incluyen diseños de fabricación funcionales aún. No se ha definido una licencia pública para las imágenes ni la marca; su publicación no concede derechos de reutilización.

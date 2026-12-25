@@ -16,3 +16,13 @@ for (const route of routes) {
 }
 assert.ok(fs.statSync(path.join(root,'downloads/MANEX-BOT_V0.1.zip')).size>1e6);
 console.log(`${routes.length} rutas verificadas y referencias locales existentes.`);
+for (const name of ['robot','plano','ficha','ingenieria','arquitectura']) {
+ const svg=fs.readFileSync(path.join(root,'images',name+'.svg'),'utf8');
+ assert.ok(svg.includes('manex-bot 9369'));
+ for (const file of ['src/assets/nombre-9369.png', 'public/images/'+name+'.png']) {
+  assert.ok(svg.includes(fs.readFileSync(file).toString('base64')),file);
+ }
+ for (const page of ['galeria','descargas']) {
+  assert.ok(fs.readFileSync(path.join(root,page,'index.html'),'utf8').includes('/images/'+name+'.svg'));
+ }
+}
