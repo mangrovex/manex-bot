@@ -5,11 +5,12 @@ export default defineConfig({
  base: '/manex-bot',
  trailingSlash: 'always',
  integrations: [starlight({
-  title:'MANEX-BOT',
+  title:'manex-bot 9369',
   favicon:'/favicon.png',
   logo:{src:'./src/assets/logo.webp'},
   defaultLocale:'root',
   locales:{root:{label:'Español',lang:'es'}},
+  components:{Footer:'./src/components/Footer.astro'},
   customCss:['./src/styles/brand.css'],
   sidebar:[
    {label:'Proyecto',items:[{label:'Inicio',slug:''},{label:'Bitácora',slug:'bitacora'},{label:'Roadmap',slug:'roadmap'}]},
