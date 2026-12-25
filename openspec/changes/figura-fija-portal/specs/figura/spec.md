@@ -10,3 +10,7 @@ La figura SHALL disponer de vistas del rostro independientes de la pose del cuer
 #### Scenario: Revisar la profundidad ocular
 - **WHEN** se consulta la figura de portada
 - **THEN** se incluyen renders frontal, lateral a 84° y de perfil a 90° respecto del casco.
+
+#### Scenario: Revisar la silueta lateral
+- **WHEN** se observa el casco desde el lateral derecho a 90°
+- **THEN** se distinguen la curvatura posterior de la antena, el auricular, el ojo y el contorno de la sonrisa y del mentón.
