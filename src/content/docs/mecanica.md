@@ -4,7 +4,7 @@ description: Carcasa funcional modular y requisitos de fabricación.
 ---
 **Estado: concepto.** Altura objetivo aproximada: 400 mm, sujeta a mediciones y estabilidad. El STL anterior de 250 mm es únicamente una figura estática.
 
-![Lámina conceptual de despiece](/manex-bot/images/plano.png)
+![Lámina conceptual de despiece](/manex-bot/images/plano.svg)
 
 ## Módulos previstos
 
