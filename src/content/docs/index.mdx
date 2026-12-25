@@ -6,8 +6,10 @@ hero:
   title: La inteligencia artificial cobra vida.
   tagline: Un compañero robótico para escuchar, comprender y conversar. Diseñado para evolucionar desde una mascota de Manexware hasta un asistente empresarial conectado a Odoo.
   image:
-    file: ../../assets/robot.png
-    alt: Concepto original de MANEX-BOT, robot azul y blanco de Manexware
+    # El campo file de Starlight recorta la imagen a 400 × 400.
+    html: >-
+      <img src="/manex-bot/images/robot.png" width="1024" height="1536"
+      fetchpriority="high" alt="Concepto original de MANEX-BOT, robot azul y blanco de Manexware">
   actions:
     - text: Explorar la ingeniería
       link: /manex-bot/arquitectura/
