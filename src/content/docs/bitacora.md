@@ -4,7 +4,7 @@ description: "Avances documentados del proyecto."
 ---
 ## 24 de diciembre de 2026 — Del personaje al robot funcional
 
-- **Identidad visual:** se definió MANEX-BOT sin elementos navideños y se seleccionó el logotipo oficial de Manexware.
+- **Identidad visual:** se definió MANEX-BOT sin elementos navideños y se seleccionó el logotipo oficial de [Manexware](https://www.manexware.com/).
 - **Modelo V0.1:** se generó un STL monobloque y un GLB coloreado de referencia. La malla STL fue reportada cerrada y de un componente; no se imprimió.
 - **Cambio de alcance:** se planteó un asistente de voz con Raspberry Pi 5, ESP32 y futura integración con Odoo.
 - **Diseño funcional:** se elaboraron las primeras láminas de ubicación de electrónica y despiece. Son ilustraciones, no CAD verificado.
