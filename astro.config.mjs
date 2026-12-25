@@ -10,6 +10,7 @@ export default defineConfig({
   logo:{src:'./src/assets/logo.webp'},
   defaultLocale:'root',
   locales:{root:{label:'Español',lang:'es'}},
+  components:{Footer:'./src/components/Footer.astro'},
   customCss:['./src/styles/brand.css'],
   sidebar:[
    {label:'Proyecto',items:[{label:'Inicio',slug:''},{label:'Bitácora',slug:'bitacora'},{label:'Roadmap',slug:'roadmap'}]},
