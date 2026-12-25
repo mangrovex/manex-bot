@@ -8,6 +8,7 @@ for (const route of routes) {
  assert.ok(fs.existsSync(file),file);
  const html=fs.readFileSync(file,'utf8');
  assert.match(html,/<html[^>]+lang="es"/);
+ assert.match(html, /<a[^>]*class="site-title [^"]*"[^>]*>.*?<span[^>]*>manex-bot 9369<\/span>/s, file);
  for (const m of html.matchAll(/(?:href|src)="(\/manex-bot\/[^"#?]*)"/g)) {
   const p=decodeURI(m[1].slice(base.length)).replace(/^\/+/,'');
   const target=path.join(root,p);

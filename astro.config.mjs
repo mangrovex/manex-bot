@@ -5,7 +5,7 @@ export default defineConfig({
  base: '/manex-bot',
  trailingSlash: 'always',
  integrations: [starlight({
-  title:'MANEX-BOT',
+  title:'manex-bot 9369',
   favicon:'/favicon.png',
   logo:{src:'./src/assets/logo.webp'},
   defaultLocale:'root',

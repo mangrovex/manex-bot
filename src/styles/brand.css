@@ -20,3 +20,18 @@
 .sl-markdown-content img{border-radius:.7rem;}
 @media(max-width:50rem){.hero{padding-block:1.5rem;}.hero img{max-height:20rem;}}
 @media(prefers-reduced-motion:reduce){.sl-link-card{transition:none;}}
+
+@font-face {
+ font-family: Mangrovex;
+ src: url('../assets/fonts/Mangrovex-ExtraBold.woff2') format('woff2');
+ font-weight: 800;
+ font-display: swap;
+}
+.site-title {
+ font-family: Mangrovex, var(--sl-font);
+ font-weight: 800;
+}
+@media (max-width: 30rem) {
+ .site-title { gap: .5rem; font-size: 4vw; }
+ .site-title img { height: 7vw; }
+}
