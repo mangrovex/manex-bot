@@ -11,6 +11,7 @@ export default defineConfig({
   defaultLocale:'root',
   locales:{root:{label:'Español',lang:'es'}},
   components:{Footer:'./src/components/Footer.astro'},
+  head:[{tag:'link',attrs:{rel:'stylesheet',href:'https://mangrovex.github.io/mangrovex-typeface/mangrovex.css'}}],
   customCss:['./src/styles/brand.css'],
   sidebar:[
    {label:'Proyecto',items:[{label:'Inicio',slug:''},{label:'Bitácora',slug:'bitacora'},{label:'Roadmap',slug:'roadmap'}]},

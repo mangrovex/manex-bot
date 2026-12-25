@@ -2,7 +2,7 @@
  --sl-color-accent-low: #163055;
  --sl-color-accent: #4089df;
  --sl-color-accent-high: #c1ddff;
- --sl-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+ --sl-font: Mangrovex, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
 :root[data-theme='light'] {
  --sl-color-accent-low:#e9f2fc;
@@ -21,14 +21,8 @@
 @media(max-width:50rem){.hero{padding-block:1.5rem;}.hero img{max-height:20rem;}}
 @media(prefers-reduced-motion:reduce){.sl-link-card{transition:none;}}
 
-@font-face {
- font-family: Mangrovex;
- src: url('../assets/fonts/Mangrovex-ExtraBold.woff2') format('woff2');
- font-weight: 800;
- font-display: swap;
-}
 .site-title {
- font-family: Mangrovex, var(--sl-font);
+ font-family: var(--sl-font);
  font-weight: 800;
 }
 @media (max-width: 30rem) {
