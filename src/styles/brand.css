@@ -9,7 +9,6 @@
  --sl-color-accent:#1558a0;
  --sl-color-accent-high:#163d78;
 }
-.site-title img{max-width:10rem; height:2rem; object-fit:contain; background:#fff;border-radius:.3rem;padding:.15rem .35rem;}
 .hero {padding-block:3rem; gap:2rem;}
 .hero h1{letter-spacing:-.045em; line-height:1.04; max-width:18ch;}
 .hero img {width:100%; height:auto; max-height:29rem; object-fit:contain; filter:drop-shadow(0 20px 28px #203b7028);}
@@ -26,6 +25,5 @@
  font-weight: 800;
 }
 @media (max-width: 30rem) {
- .site-title { gap: .5rem; font-size: 4vw; }
- .site-title img { height: 7vw; }
+ .site-title { font-size: min(5.5vw, 1.25rem); }
 }

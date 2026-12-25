@@ -7,7 +7,6 @@ export default defineConfig({
  integrations: [starlight({
   title:'manex-bot 9369',
   favicon:'/favicon.png',
-  logo:{src:'./src/assets/logo.webp'},
   defaultLocale:'root',
   locales:{root:{label:'Español',lang:'es'}},
   components:{Footer:'./src/components/Footer.astro'},

@@ -9,6 +9,10 @@ for (const route of routes) {
  const html=fs.readFileSync(file,'utf8');
  assert.match(html,/<html[^>]+lang="es"/);
  assert.match(html, /<a[^>]*class="site-title [^"]*"[^>]*>.*?<span[^>]*>manex-bot 9369<\/span>/s, file);
+ const title = html.match(/<a[^>]*class="site-title [^"]*"[^>]*>(.*?)<\/a>/s)?.[1];
+ assert.doesNotMatch(title, /<img\b/, file);
+ const mentions = html.match(/<a[^>]*href="https:\/\/www\.manexware\.com\/"[^>]*>Manexware<\/a>/g);
+ assert.equal(mentions?.length, ['', 'bitacora', 'descargas'].includes(route) ? 2 : 1, file);
  for (const url of ['https://www.manexware.com/', 'https://mangrovex.github.io/']) {
   assert.ok(html.includes(`href="${url}"`), `${file}: ${url}`);
  }
